@@ -1,9 +1,12 @@
 Welcome to the CandyVim wiki!
 
-## An Eye Candy Neovim config built to work most efficiently with Frontend Development
+## An Eye Candy Neovim configuration
 
 This is based on [Ecovim](https://github.com/ecosse3/nvim) with a lot of useless eye candy
 thrown in to demonstrate how useful Neovim is even loaded up with candy.
+
+CandyVim is built to work most efficiently with Frontend Development and
+integrated into the [Lazyman Neovim Configuration Manager](https://lazyman.dev).
 
 ## Features
 
@@ -47,6 +50,14 @@ TailwindCSS with nvim-cmp
 Which Key Menu
 
 ![WhichKey](./screenshots/4-which-key.png)
+
+Which Key Games Menu
+
+![WhichKey Games](./screenshots/4-which-key-games.png)
+
+Which Key Duck Menu
+
+![WhichKey Duck](./screenshots/4-which-key-duck.png)
 
 Lazygit
 
@@ -250,8 +261,7 @@ Comma (,) is my Leader key.
 
 </details>
 
-Check out the which-key menu and keybindings.lua for most used maps.
-
+Check out the which-key menu and `keybindings.lua` for most used maps.
 
 ## Performance
 
